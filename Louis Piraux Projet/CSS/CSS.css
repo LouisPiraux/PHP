@@ -1,0 +1,12 @@
+body {
+    background-color: red;
+}
+
+ul {
+    display: flex;
+}
+
+li {
+    margin: 10px;
+    list-style-type: none;
+}
